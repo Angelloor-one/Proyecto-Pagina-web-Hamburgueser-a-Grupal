@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Tech | Nuestro Menú</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Burger Tech</h1>
+        <nav id="menu-navegacion">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="menu.html">Nuestro Menú</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+                <li><a href="#" id="btn-dark-mode">🌙 Modo Oscuro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="menu-galeria">
+        <h2>Conoce nuestras especialidades</h2>
+        
+        <article class="slideshow-container">
+            
+            <div class="slide fade">
+                <div class="slide-content">
+                    <div class="slide-img">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=80" alt="Hamburguesa Clásica">
+                    </div>
+                    <div class="slide-info">
+                        <h3>La Clásica Tech</h3>
+                        <p class="descripcion">El clásico que nunca compila con errores. Jugosa y perfecta para cualquier antojo.</p>
+                        <ul class="caracteristicas">
+                            <li>🥩 100% Carne de res (200g)</li>
+                            <li>🧀 Queso cheddar derretido</li>
+                            <li>🥬 Lechuga fresca y tomate</li>
+                            <li>🍞 Pan artesanal brioche</li>
+                        </ul>
+                        <p class="precio">$5.99</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide fade">
+                <div class="slide-content">
+                    <div class="slide-img">
+                        <img src="https://images.unsplash.com/photo-1586816001966-79b736744398?w=800&q=80" alt="Hamburguesa Doble">
+                    </div>
+                    <div class="slide-info">
+                        <h3>Doble Bug</h3>
+                        <p class="descripcion">Para esos días donde necesitas el doble de energía para seguir programando.</p>
+                        <ul class="caracteristicas">
+                            <li>🥩 Doble carne de res Smash</li>
+                            <li>🧀 Extra queso cheddar</li>
+                            <li>🥓 Tocino crujiente Ahumado</li>
+                            <li>🧅 Cebolla caramelizada</li>
+                        </ul>
+                        <p class="precio">$8.50</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide fade">
+                <div class="slide-content">
+                    <div class="slide-img">
+                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=800&q=80" alt="Hamburguesa de Pollo">
+                    </div>
+                    <div class="slide-info">
+                        <h3>Chicken Frontend</h3>
+                        <p class="descripcion">Ligera por fuera, robusta por dentro. Una experiencia crujiente inigualable.</p>
+                        <ul class="caracteristicas">
+                            <li>🍗 Pechuga de pollo Crispy</li>
+                            <li>🥗 Ensalada Coleslaw</li>
+                            <li>🥒 Pepinillos agridulces</li>
+                            <li>🍯 Salsa Honey Mustard</li>
+                        </ul>
+                        <p class="precio">$6.75</p>
+                    </div>
+                </div>
+            </div>
+
+            <a class="prev" onclick="cambiarSlide(-1)">&#10094;</a>
+            <a class="next" onclick="cambiarSlide(1)">&#10095;</a>
+        </article>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Burger Tech. Diseñado por ALP. Proyecto DAW Primer Parcial.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

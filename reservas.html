@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Tech | Reservas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Burger Tech</h1>
+        <nav id="menu-navegacion">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="menu.html">Nuestro Menú</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+                <li><a href="#" id="btn-dark-mode">🌙 Modo Oscuro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="seccion-reservas">
+        <h2>Reserva tu mesa</h2>
+        <p>Llena los datos a continuación y nos pondremos en contacto contigo para confirmar.</p>
+        
+        <form id="form-reserva">
+            <div class="grupo-form">
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" placeholder="Ej. Juan Pérez">
+                <small class="error" id="error-nombre"></small>
+            </div>
+
+            <div class="grupo-form">
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" placeholder="ejemplo@correo.com">
+                <small class="error" id="error-email"></small>
+            </div>
+
+            <div class="grupo-form">
+                <label for="fecha">Fecha de reserva:</label>
+                <input type="date" id="fecha">
+                <small class="error" id="error-fecha"></small>
+            </div>
+
+            <button type="submit" class="btn" style="width: 100%;">Confirmar Reserva</button>
+            
+            <p id="mensaje-exito" style="display: none; color: #27ae60; font-weight: bold; margin-top: 15px; text-align: center;">¡Reserva validada y enviada con éxito!</p>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Burger Tech. Diseñado por ALP. Proyecto DAW Primer Parcial.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
